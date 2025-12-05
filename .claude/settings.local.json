@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m py_compile:*)",
+      "Bash(python3:*)",
+      "Bash(pip3 install:*)",
+      "Bash(timeout 10 python3:*)",
+      "Bash(timeout 15 python3:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
